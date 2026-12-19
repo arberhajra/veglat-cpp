@@ -56,8 +56,14 @@ bool verifikoPin(int pinSakt) {
 
 // --- Pjesa per Anetarin 2 ---
 void shfaqBilancin(double bilanci) {
-    // TODO: Te plotesohet nga Anetari 2
-    cout << "Bilanci: (ende nuk eshte implementuar)" << endl;
+    cout << "\n--- GJENDJA E LLOGARISE ---" << endl;
+    cout << "Bilanci juaj aktual eshte: " << bilanci << " EUR" << endl;
+
+    if (bilanci == 0) {
+        cout << "Nuk keni fonde te disponueshme per terheqje." << endl;
+    }
+
+    cout << "---------------------------" << endl;
 }
 
 // --- Pjesa per Anetarin 3 ---
@@ -81,15 +87,4 @@ double depozito(double bilanci) {
 double terhiq(double bilanci) {
     // TODO: Te plotesohet nga Anetari 4
     return bilanci;
-}
-// --- Pjesa per Anetarin 2 ---
-void shfaqBilancin(double bilanci) {
-    cout << "\n--- GJENDJA E LLOGARISE ---" << endl;
-    cout << "Bilanci juaj aktual eshte: " << bilanci << " EUR" << endl;
-
-    if (bilanci == 0) {
-        cout << "Nuk keni fonde te disponueshme per terheqje." << endl;
-    }
-
-    cout << "---------------------------" << endl;
 }
