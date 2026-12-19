@@ -62,7 +62,18 @@ void shfaqBilancin(double bilanci) {
 
 // --- Pjesa per Anetarin 3 ---
 double depozito(double bilanci) {
-    // TODO: Te plotesohet nga Anetari 3
+    double shuma;
+
+    cout << "Shkruani shumen qe deshironi te depozitoni: ";
+    cin >> shuma;
+
+    if (shuma > 0) {
+        bilanci = bilanci + shuma;
+        cout << "Depozitimi u krye me sukses! Bilanci i ri: " << bilanci << " EUR" << endl;
+    } else {
+        cout << "Gabim: Shuma duhet te jete me e madhe se 0." << endl;
+    }
+    
     return bilanci;
 }
 
