@@ -50,8 +50,23 @@ int main() {
 
 
 bool verifikoPin(int pinSakt) {
-    // TODO: Te plotesohet nga Anetari 1
-    return true;
+    int pin = 0;
+    int tentativa = 0;
+
+    while (tentativa < 3) {
+        cout << "Shkruani PIN-in: ";
+        cin >> pin;
+
+        if (pin == pinSakt) {
+            cout << "PIN i sakte! Mire se vini." << endl;
+            return true;
+        } else {
+            tentativa = tentativa + 1;
+            cout << "PIN i gabuar. Tentativa te mbetura: " << (3 - tentativa) << endl;
+        }
+    }
+
+    return false;
 }
 
 
