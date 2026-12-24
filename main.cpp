@@ -85,6 +85,21 @@ double depozito(double bilanci) {
 
 
 double terhiq(double bilanci) {
-    // TODO: Te plotesohet nga Anetari 4
+    double shuma = 0.0;
+
+    cout << "Shkruani shumen qe deshironi te terhiqni: ";
+    cin >> shuma;
+
+    if (shuma > 0) {
+        if (shuma <= bilanci) {
+            bilanci = bilanci - shuma;
+            cout << "Terheqja u krye! Bilanci i ri: " << bilanci << " EUR" << endl;
+        } else {
+            cout << "Gabim: Fonde te pamjaftueshme." << endl;
+        }
+    } else {
+        cout << "Gabim: Shume e pavlefshme (<= 0)." << endl;
+    }
+
     return bilanci;
 }
