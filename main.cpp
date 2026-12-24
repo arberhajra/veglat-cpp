@@ -2,7 +2,7 @@
 
 using namespace std;
 
-// Deklarimi i funksioneve (secili anetar do ta plotesoje funksionin e vet)
+
 bool verifikoPin(int pinSakt);
 void shfaqBilancin(double bilanci);
 double depozito(double bilanci);
@@ -10,7 +10,7 @@ double terhiq(double bilanci);
 
 int main() {
     const int PIN_SAKT = 1234;
-    double bilanci = 1000.0; // Bilanci fillestar
+    double bilanci = 1000.0; 
     int zgjedhja;
 
     if (!verifikoPin(PIN_SAKT)) {
@@ -48,13 +48,13 @@ int main() {
     return 0;
 }
 
-// --- Pjesa per Anetarin 1 ---
+
 bool verifikoPin(int pinSakt) {
     // TODO: Te plotesohet nga Anetari 1
     return true;
 }
 
-// --- Pjesa per Anetarin 2 ---
+
 void shfaqBilancin(double bilanci) {
     cout << "\n--- GJENDJA E LLOGARISE ---" << endl;
     cout << "Bilanci juaj aktual eshte: " << bilanci << " EUR" << endl;
@@ -66,7 +66,7 @@ void shfaqBilancin(double bilanci) {
     cout << "---------------------------" << endl;
 }
 
-// --- Pjesa per Anetarin 3 ---
+
 double depozito(double bilanci) {
     double shuma;
 
@@ -83,7 +83,7 @@ double depozito(double bilanci) {
     return bilanci;
 }
 
-// --- Pjesa per Anetarin 4 ---
+
 double terhiq(double bilanci) {
     // TODO: Te plotesohet nga Anetari 4
     return bilanci;
